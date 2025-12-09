@@ -1,0 +1,5 @@
+{
+  "name": "Altuvi Clone",
+  "description": "A professional Vietnamese Horoscope (Tu Vi) application replicating the UI/UX of Altuvi.com, featuring a specialized input form and a responsive 12-palace grid layout.",
+  "requestFramePermissions": []
+}
